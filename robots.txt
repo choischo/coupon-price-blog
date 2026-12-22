@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://choischo.github.io/coupon-price-blog/sitemap.xml
