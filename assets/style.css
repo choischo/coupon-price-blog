@@ -833,6 +833,11 @@ tr.is-low .meter > i {
   content: none;
 }
 
+.checklist li strong {
+  display: block;
+  margin-bottom: 2px;
+}
+
 .checklist li::before {
   content: "✓";
   position: absolute;
